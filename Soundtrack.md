@@ -4,3 +4,5 @@
 * Solxis - solxis.com (Jamendo)
   * Sounds + Nature Vol. 1 & 2 
 * https://soundcloud.com/ryve-gretur/endless-forest
+* https://soundcloud.com/nicolas-niconectado/rnps-2
+* https://soundcloud.com/half-a-mind-and-one-hand/1rc
