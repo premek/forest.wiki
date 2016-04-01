@@ -13,8 +13,8 @@
   - po cestě můžou být nepřátelé - zvířecí/cizí
   - chceme záporáka od začátku
 
-Zatím poslední verze názvu hry: Mashroom Ran 2: Sahman Bozzle :dancer: 
+Zatím poslední verze názvu hry: **Mashroom Ran 2: Sahman Bozzle** :dancer: 
 
-Stručný popis:
+**Stručný popis:**
 
 Puzzle hra s prvky z plošinovek s mechanikou ovládání zvířat. Hlavní postavou je šaman a jeho cílem je uzdravit ... získáním léčivé rostliny.
