@@ -1,4 +1,4 @@
-## Poznámky z porady 27.3.2016 - náplň hry atd.
+## Poznámky z beerbrainstormingu 27.3.2016 - náplň hry atd.
 
 * onemocnělej člověk (náčelník/šamanova žena atd.)
   - buď sám
