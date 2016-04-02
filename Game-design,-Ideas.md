@@ -11,7 +11,8 @@
   - ovlada zvirata
     - [pv] jak? staci neco zmacknout a je ovladnuty? Musi to udelat nejak aby ho "dokazal" ovladnout a muze se stat ze se to nepovede a utece mu? To je asi blbost. Bude mit nejakou "manu", ktera mu byde ubyvat, kdyz ovladne zvire a bude ji doplnovat po ceste houbama? 
   - po cestě budou rozcestí, kde nebude nejprve moct někam jít (třeba tam bude zvíře, který nemůže zatím ovládat) a půjde jednou cestou, na konci něco najde (třeba jinou houbu) a tím může dělat to co nemohl předtím (ovládat nové zvíře) a vrátí se na rozcestí a může jít novou cestou
-    - [pv] mohlo by tam nekde byt videt, jaka zvirata jeste neumi a jaka jo. Schopnost ovladat ty novy teda bude ziskavat sebranim zas nejake houby, jo?
+    - [pv] mohlo by tam nekde byt videt, jaka zvirata jeste neumi a jaka jo. [???](http://www.videogamesblogger.com/wp-content/uploads/2016/02/far-cry-primal-rare-animals-locations-guide.jpg)
+    - Schopnost ovladat ty novy teda bude ziskavat sebranim zas nejake houby, jo? 
   - po cestě můžou být sběratelský věci
     - TODO: jaky?
   - po cestě můžou být nepřátelé - zvířecí/cizí
