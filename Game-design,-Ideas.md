@@ -19,12 +19,15 @@
     - [mř] Necim takovym, nejspis novy houby, kdyz uz chceme mit houbu v nazvu :)
   - po cestě můžou být sběratelský věci
     - TODO: jaky?
+    - [mp] Musis se vzit do kuze samana, co tak ma nejraci. Takze zase houby. ;)
   - po cestě můžou být nepřátelé - zvířecí/cizí
     - [pv] co budou delat, jenho zabijou, nebo s nima bude bojovat? Mit tam nejaky system boje by to podle me uz moc zeslozitilo - myslim z pohledu hrace, ze uz by to nebylo moc puzzle - nebo nevim
     - [mř] Yep, staci kdyz jakmile se setka nechranenej s nepritelem tak umre. Musi pouzit zvirata a okoli aby nepritele bud znicil(shodil kamen nebo tak) nebo se mu vyhnul.
+    - [mp] Jo system boje je asi komplikovanej, leda ze by moh hodit sutr treba jedine. A nebo to prave bude delat naky zvire za nej, treba opice muze hazet nebo naka selma muze toho nepritele sezrat, kachna muze nekomu hazet na hlavu piana a tak ;)
   - chceme záporáka od začátku
     - [pv] co je to za curaka a proc nam onemocnel zenu? 
     - chcipne nakonec? -- asi nemusi
+    - [mp] Na to by se asi spis teda hodilo, ze onemocni nacelnik, toho muze nejakej nepritel proste nekde zranit. Kdyby to byla zena, tak leda, ze by ji nekdo ocaroval, coz nevim, jestli se tam primo hodi.
 
 Zatím poslední verze názvu hry: **Mashroom Run 2: Sahman Bozzle** :dancer: 
 
